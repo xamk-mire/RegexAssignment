@@ -1,0 +1,8 @@
+[2025-03-17 09:00:00] INFO: Application started
+[2025-03-17 09:00:01] INFO: Loading configuration
+[2025-03-17 09:00:05] WARNING: Cache miss for key 'user:123'
+[2025-03-17 09:01:00] ERROR: Connection timeout to database
+[2025-03-17 09:01:01] ERROR: Contact admin@example.com for support
+[2025-03-17 09:02:00] INFO: Retry successful
+[2025-03-17 09:02:30] DEBUG: Request received from 192.168.1.1
+[2025-03-17 09:03:00] INFO: Visit https://docs.example.com for more info
